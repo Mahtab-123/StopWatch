@@ -1,16 +1,93 @@
-# React + Vite
+# ⏱️ React Stopwatch App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean and modern **Stopwatch Application** built using **React.js**.  
+It allows you to start, stop, and reset time with a smooth UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- ▶️ Start timer  
+- ⏸️ Stop timer  
+- 🔄 Reset timer  
+- ⏱️ Time formatted as `MM:SS`  
+- ⚡ Uses React Hooks (`useState`, `useRef`, `useEffect`)  
+- 🧠 Prevents multiple intervals (optimized logic)  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js  
+- JavaScript  
+- CSS  
+
+---
+
+## 📂 Project Structure
+
+```
+Stopwatch-App/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+├── index.html
+├── package.json
+```
+
+---
+
+## ⚙️ How It Works
+
+- `useState` → manages time  
+- `useRef` → stores interval ID  
+- `setInterval()` → increments time every second  
+- `clearInterval()` → stops timer  
+
+```javascript
+intervalIDRef.current = setInterval(() => {
+  setTime(prev => prev + 1);
+}, 1000);
+```
+
+---
+
+## 🧑‍💻 Run Locally
+
+```bash
+git clone https://github.com/your-username/react-stopwatch.git
+cd react-stopwatch
+npm install
+npm run dev
+```
+
+---
+
+## 🚀 Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## ✨ Future Improvements
+
+- ⏰ Add milliseconds support  
+- 🎨 Dark/Light mode toggle  
+- 📱 Mobile optimized UI  
+- 🔊 Add sound on stop/reset  
+
+---
+
+## 👨‍💻 Author
+
+**Mahtab Alam**  
+Aspiring Software Developer | AI Enthusiast  
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
