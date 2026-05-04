@@ -5,6 +5,13 @@ It allows you to start, stop, and reset time with a smooth UI.
 
 ---
 
+
+## 🌐 Live Demo
+
+https://stop-watch-rho-cyan.vercel.app/
+
+---
+
 ## 🚀 Features
 
 - ▶️ Start timer  
