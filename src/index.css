@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#root {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Stopwatch Card */
+h1 {
+    font-size: 60px;
+    color: #00f5d4;
+    margin-bottom: 30px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(0, 245, 212, 0.5);
+    border: 2px solid #45726c;
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0px 0px 10px 10px #5a9991;
+
+}
+
+/* Button Container */
+div {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Buttons */
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #111;
+    color: #00f5d4;
+    border: 1px solid #00f5d4;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+button:hover {
+    background: #00f5d4;
+    color: #111;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 245, 212, 0.5);
+}
+
+/* Active Effect */
+button:active {
+    transform: scale(0.95);
+}
